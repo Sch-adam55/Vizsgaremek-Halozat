@@ -7,7 +7,7 @@ A vizsgaremeknek az alábbi elvárásoknak kell megfelelnie: <br>
 • tartalmaz második és harmadik rétegbeli redundáns megoldásokat <br>
 • IPv4 és IPv6 címzési rendszert egyaránt használ <br>
 • Vezeték nélküli hálózatot is tartalmaz ✅ <br>
-• statikus és dinamikus forgalomirányítást egyaránt megvalósít ✅A/B/C <br>
+• statikus és dinamikus forgalomirányítást egyaránt megvalósít ✅A/❌B/❌C <br>
 • statikus és dinamikus címfordítást alkalmaz ✅A/❌B/❌C <br>
 • WAN-összeköttetéseket is tartalmaz ✅ <br>
 • virtuális magánhálózati kapcsolatot (VPN) is megvalósít ✅A/❌B/❌C <br>
